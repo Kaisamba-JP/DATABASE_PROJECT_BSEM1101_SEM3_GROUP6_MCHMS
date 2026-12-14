@@ -1,0 +1,898 @@
+<mxfile host="Electron">
+  <diagram name="Appointments ERD" id="appointments-erd">
+    <mxGraphModel dx="774" dy="516" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#14532d;" value="MCHMS – SECTION 2 Appointments and Communication Module: Entity Relationship Diagram (7 tables)" vertex="1">
+          <mxGeometry height="36" width="1100" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="t_appointment_type" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#e8f5e9;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="appointment_type" vertex="1">
+          <mxGeometry height="126" width="270" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="appointment_type_id" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#047857;" value="UQ" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="type_name" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(100)" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="description" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="applies_lateness_rules" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="BOOLEAN" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="is_active" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="t_appointment_type" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="BOOLEAN" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="t_appointment_type_provider" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#e8f5e9;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="appointment_type_provider" vertex="1">
+          <mxGeometry height="66" width="270" x="40" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK,FK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_type_id" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK,FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="provider_type_id" vertex="1">
+          <mxGeometry height="20" width="113" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="t_appointment_type_provider" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="165" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="t_provider_type" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#6b7280;strokeColor=#6b7280;swimlaneFillColor=#f3f4f6;dashed=1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="provider_type  (Core)" vertex="1">
+          <mxGeometry height="46" width="270" x="40" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="t_provider_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="t_provider_type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="provider_type_id" vertex="1">
+          <mxGeometry height="20" width="218" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_patient" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#6b7280;strokeColor=#6b7280;swimlaneFillColor=#f3f4f6;dashed=1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="patient  (Core)" vertex="1">
+          <mxGeometry height="46" width="270" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="t_patient" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="t_patient" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="patient_id" vertex="1">
+          <mxGeometry height="20" width="218" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_child" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#6b7280;strokeColor=#6b7280;swimlaneFillColor=#f3f4f6;dashed=1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="child  (Core)" vertex="1">
+          <mxGeometry height="46" width="270" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="t_child" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="t_child" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="child_id" vertex="1">
+          <mxGeometry height="20" width="218" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_facility" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#6b7280;strokeColor=#6b7280;swimlaneFillColor=#f3f4f6;dashed=1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="facility  (Core)" vertex="1">
+          <mxGeometry height="46" width="270" x="40" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="t_facility" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="t_facility" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="facility_id" vertex="1">
+          <mxGeometry height="20" width="218" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_appointment" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#fff8e1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="appointment" vertex="1">
+          <mxGeometry height="546" width="300" x="420" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="appointment_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="patient_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="child_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="caregiver_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="facility_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_type_id" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_date" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="room" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(50)" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_status" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(30)" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="urgency" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="issue_description" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="is_emergency" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="BOOLEAN" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="assigned_by" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c72" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="patient_arrived_at" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c73" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c74" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c75" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="patient_arrival_method" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c76" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c77" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="c78" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="patient_confirmed_by" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="c79" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="c80" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c81" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="provider_arrived_at" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c82" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c83" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="c84" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="provider_arrival_method" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="c85" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="c86" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="c87" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="provider_confirmed_by" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="c88" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="c89" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="c90" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="consultation_ended_at" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="c91" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="c92" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="c93" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="cancelled_by" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="c94" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="c95" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="c96" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="cancel_reason" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="c97" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="c98" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="c99" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="cancelled_at" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="c100" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="c101" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="c102" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="rescheduled_from" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="c103" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="c104" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="c105" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="notes" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="c106" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="c107" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="c108" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="143" x="52" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="c109" parent="t_appointment" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="195" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="t_arrival_code" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#fff8e1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="arrival_code" vertex="1">
+          <mxGeometry height="246" width="290" x="860" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c110" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c111" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="arrival_code_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c112" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c113" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c114" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c115" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c116" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c117" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="for_role" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c118" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(10)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c119" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c120" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="requested_by" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c121" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c122" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c123" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="generated_by" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c124" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c125" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c126" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="code" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c127" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(4)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c128" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c129" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="code_status" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c130" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c131" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c132" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="failed_attempts" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c133" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c134" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c135" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c136" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c137" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c138" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="generated_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c139" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c140" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c141" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="used_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c142" parent="t_arrival_code" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="t_appointment_change" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#fff8e1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="appointment_change" vertex="1">
+          <mxGeometry height="326" width="290" x="860" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c143" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c144" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="change_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c145" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c146" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c147" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c148" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c149" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c150" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="change_type" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c151" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c152" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c153" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="source" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c154" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(30)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c155" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c156" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="requested_by" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c157" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c158" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c159" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="handled_by" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c160" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c161" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c162" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="from_caregiver_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c163" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c164" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c165" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="to_caregiver_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c166" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c167" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c168" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="proposed_date" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c169" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c170" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c171" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="new_date" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c172" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c173" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c174" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="new_appointment_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c175" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c176" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c177" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="reason" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c178" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c179" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c180" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="change_status" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c181" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="c182" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c183" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c184" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c185" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c186" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="handled_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c187" parent="t_appointment_change" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="t_reminder" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#fff8e1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="reminder" vertex="1">
+          <mxGeometry height="266" width="290" x="860" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="c188" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c189" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="reminder_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c190" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c191" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c192" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="recipient_user_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c193" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c194" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c195" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="appointment_id" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c196" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c197" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c198" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="sent_by" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c199" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c200" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c201" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="reminder_type" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c202" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(30)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c203" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c204" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="reminder_message" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c205" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c206" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c207" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="channel" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c208" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c209" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c210" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="sent_status" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c211" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c212" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c213" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="is_read" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c214" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="BOOLEAN" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c215" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c216" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="read_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c217" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="c218" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c219" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="reminder_date" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c220" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c221" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c222" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="133" x="52" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="c223" parent="t_reminder" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="185" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="t_user_account" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#6b7280;strokeColor=#6b7280;swimlaneFillColor=#f3f4f6;dashed=1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="user_account  (Core)" vertex="1">
+          <mxGeometry height="66" width="280" x="1300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c224" parent="t_user_account" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c225" parent="t_user_account" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="user_id" vertex="1">
+          <mxGeometry height="20" width="228" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c226" parent="t_user_account" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c227" parent="t_user_account" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=2;fontColor=#6b7280;" value="… all other columns: see Core ERD" vertex="1">
+          <mxGeometry height="20" width="228" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="t_user_message" parent="1" style="swimlane;fontStyle=1;childLayout=none;horizontal=1;startSize=26;fontColor=#ffffff;fillColor=#14532d;strokeColor=#14532d;swimlaneFillColor=#fff8e1;rounded=0;marginBottom=0;collapsible=0;fontSize=13;html=1;" value="user_message" vertex="1">
+          <mxGeometry height="166" width="280" x="1300" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="c228" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#b45309;" value="PK" vertex="1">
+          <mxGeometry height="20" width="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c229" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;" value="message_id" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c230" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="SERIAL" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c231" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c232" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="sender_id" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c233" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c234" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#1d4ed8;" value="FK" vertex="1">
+          <mxGeometry height="20" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c235" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="receiver_id" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c236" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="INT" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c237" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c238" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="subject" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c239" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="VARCHAR(200)" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c240" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c241" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="message_body" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c242" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TEXT" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="c243" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c244" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="is_read" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c245" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="BOOLEAN" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c246" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;fontStyle=1;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c247" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;" value="sent_at" vertex="1">
+          <mxGeometry height="20" width="123" x="52" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c248" parent="t_user_message" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingRight=6;fontSize=10;fontColor=#6b7280;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="20" width="105" x="175" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="c249" edge="1" parent="1" source="t_appointment_type" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.2222;exitY=1.0;exitDx=0;exitDy=0;entryX=0.2222;entryY=0.0;entryDx=0;entryDy=0;" target="t_appointment_type_provider" value="appointment_type_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c250" edge="1" parent="1" source="t_provider_type" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.6296;exitY=0.0;exitDx=0;exitDy=0;entryX=0.6296;entryY=1.0;entryDx=0;entryDy=0;" target="t_appointment_type_provider" value="provider_type_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c251" edge="1" parent="1" source="t_appointment_type" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.2857;exitDx=0;exitDy=0;entryX=0.0;entryY=0.0659;entryDx=0;entryDy=0;" target="t_appointment" value="appointment_type_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c252" edge="1" parent="1" source="t_patient" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.7826;exitDx=0;exitDy=0;entryX=0.0;entryY=0.1026;entryDx=0;entryDy=0;" target="t_appointment" value="patient_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="335" y="536" />
+              <mxPoint x="335" y="146" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c253" edge="1" parent="1" source="t_child" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.7826;exitDx=0;exitDy=0;entryX=0.0;entryY=0.1392;entryDx=0;entryDy=0;" target="t_appointment" value="child_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="616" />
+              <mxPoint x="350" y="166" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c254" edge="1" parent="1" source="t_facility" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.7826;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2125;entryDx=0;entryDy=0;" target="t_appointment" value="facility_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="696" />
+              <mxPoint x="365" y="206" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c255" edge="1" parent="1" source="t_appointment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.0513;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2276;entryDx=0;entryDy=0;" target="t_arrival_code" value="appointment_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="118" />
+              <mxPoint x="800" y="146" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c256" edge="1" parent="1" source="t_appointment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.0623;exitDx=0;exitDy=0;entryX=0.0;entryY=0.1718;entryDx=0;entryDy=0;" target="t_appointment_change" value="appointment_id,&lt;br&gt;new_appointment_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="785" y="124" />
+              <mxPoint x="785" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c257" edge="1" parent="1" source="t_appointment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.0733;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2857;entryDx=0;entryDy=0;" target="t_reminder" value="appointment_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="130" />
+              <mxPoint x="770" y="826" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c258" edge="1" parent="1" source="t_appointment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.0806;exitDx=0;exitDy=0;entryX=1.0;entryY=0.9084;entryDx=0;entryDy=0;" target="t_appointment" value="rescheduled_from">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="745" y="134" />
+              <mxPoint x="745" y="586" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c259" edge="1" parent="1" source="t_user_account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.4848;exitDx=0;exitDy=0;entryX=1.0;entryY=0.3902;entryDx=0;entryDy=0;" target="t_arrival_code" value="requested_by,&lt;br&gt;generated_by">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="122" />
+              <mxPoint x="1180" y="186" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c260" edge="1" parent="1" source="t_user_account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.697;exitDx=0;exitDy=0;entryX=1.0;entryY=0.3558;entryDx=0;entryDy=0;" target="t_appointment_change" value="requested_by, handled_by,&lt;br&gt;from_caregiver_id,&lt;br&gt;to_caregiver_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="136" />
+              <mxPoint x="1200" y="496" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c261" edge="1" parent="1" source="t_user_account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.9091;exitDx=0;exitDy=0;entryX=1.0;entryY=0.2105;entryDx=0;entryDy=0;" target="t_reminder" value="recipient_user_id,&lt;br&gt;sent_by">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="150" />
+              <mxPoint x="1220" y="806" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c262" edge="1" parent="1" source="t_user_account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="t_appointment" value="caregiver_id, assigned_by, patient_confirmed_by,&lt;br&gt;provider_confirmed_by, cancelled_by">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="62" />
+              <mxPoint x="570" y="62" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c263" edge="1" parent="1" source="t_user_account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=6;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeColor=#374151;strokeWidth=1.5;fontSize=9;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="t_user_message" value="sender_id, receiver_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c276" parent="1" style="text;html=1;strokeColor=#d6c200;fillColor=#fffde7;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;whiteSpace=wrap;fontSize=10;fontStyle=2;" value="Appointment status, arrival codes and reminders: arrival_code and reminder rows belong to one appointment; appointment_change records a reassign or reschedule and can point to the new appointment it created." vertex="1">
+          <mxGeometry height="64" width="440" x="1220" y="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
