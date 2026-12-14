@@ -290,3 +290,6 @@ PyQt6 GUI              ✓ Complete
 Supabase Integration   ✓ Complete
 Testing                ✓ Complete
 Deployment             ✓ Complete
+
+
+License MIT License
